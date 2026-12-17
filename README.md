@@ -45,3 +45,7 @@ The order of the runs and every change to them is recorded, with dates, in `docs
 - The site is an approximate model of a university campus; the no-fly and over-people zones are invented and are not real airspace.
 - Battery and power are modelled in scoring because SIH thrust does not depend on battery voltage (see `dt1h/battery.py` and Section 2.3 of the paper).
 - Prompts, payload templates and the exact gate thresholds are also listed in the paper's Supplementary Notes S1–S2 and Table S12.
+
+## Licence
+
+Educational use only (see `LICENSE`): personal study, teaching and coursework, and checking or reproducing the paper's results. Commercial use, redistribution, and any use to approve or control a real aircraft need the author's written permission. Third-party components (PX4-Autopilot, MAVSDK, Python packages) keep their own licences.
