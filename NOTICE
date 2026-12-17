@@ -1,0 +1,9 @@
+Copyright (c) 2026 Salih Sarp, Gebze Technical University.
+
+This software is licensed under the PolyForm Strict License 1.0.0 (see LICENSE.md,
+https://polyformproject.org/licenses/strict/1.0.0).
+
+Third-party software that it downloads or calls (for example PX4-Autopilot, MAVSDK and Python packages)
+remains under its own licence.
+
+For uses not covered by the licence, contact Salih@gtu.edu.tr.

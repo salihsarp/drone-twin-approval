@@ -48,4 +48,6 @@ The order of the runs and every change to them is recorded, with dates, in `docs
 
 ## Licence
 
-Educational use only (see `LICENSE`): personal study, teaching and coursework, and checking or reproducing the paper's results. Commercial use, redistribution, and any use to approve or control a real aircraft need the author's written permission. Third-party components (PX4-Autopilot, MAVSDK, Python packages) keep their own licences.
+Copyright (c) 2026 Salih Sarp. Licensed under the [PolyForm Strict License 1.0.0](https://polyformproject.org/licenses/strict/1.0.0) (`LICENSE.md`): free use for any noncommercial purpose, including personal study, teaching, research and use by educational and public research institutions; no distribution and no changes or derived works; no commercial use. For other uses, contact the author (`NOTICE`). Third-party components (PX4-Autopilot, MAVSDK, Python packages) keep their own licences.
+
+The software is a simulation research tool. It has not been flight-tested and must not be used to approve or control a real aircraft.
