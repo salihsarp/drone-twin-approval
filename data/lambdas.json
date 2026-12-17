@@ -1,0 +1,542 @@
+{
+ "comm": {
+  "0.05": {
+   "lambda": -0.05077268206973294,
+   "cal_auto_rate": 0.448125,
+   "cal_risk": 0.03,
+   "n_states": 400,
+   "n": 4800,
+   "n_high": 2319,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": 0.011177941225700512,
+   "cal_auto_rate": 0.5510416666666667,
+   "cal_risk": 0.0725,
+   "n_states": 400,
+   "n": 4800,
+   "n_high": 2319,
+   "resample_share_ok": 1.0
+  }
+ },
+ "comm_template_only": {
+  "0.05": {
+   "lambda": -0.0018838150843489868,
+   "cal_auto_rate": 0.40708333333333335,
+   "cal_risk": 0.03,
+   "n_states": 400,
+   "n": 2400,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": 0.0058424822215030845,
+   "cal_auto_rate": 0.48333333333333334,
+   "cal_risk": 0.0725,
+   "n_states": 400,
+   "n": 2400,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  }
+ },
+ "comm_rel": {
+  "0.05": {
+   "lambda": -0.0580021665128325,
+   "cal_auto_rate": 0.4452083333333333,
+   "cal_risk": 0.03,
+   "n_states": 400,
+   "n": 4800,
+   "n_high": 2319,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": 0.00849226146230223,
+   "cal_auto_rate": 0.5729166666666666,
+   "cal_risk": 0.0725,
+   "n_states": 400,
+   "n": 4800,
+   "n_high": 2319,
+   "resample_share_ok": 1.0
+  }
+ },
+ "comm_A1": {
+  "0.05": {
+   "lambda": -0.3040483204064849,
+   "cal_auto_rate": 0.18333333333333332,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.14120155389730474,
+   "cal_auto_rate": 0.34944444444444445,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  }
+ },
+ "comm_A1_rel": {
+  "0.05": {
+   "lambda": -0.30492369090104177,
+   "cal_auto_rate": 0.18333333333333332,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.14130616568757276,
+   "cal_auto_rate": 0.355,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  }
+ },
+ "partial_A1": {
+  "0.05": {
+   "lambda": -0.19214915529161594,
+   "cal_auto_rate": 0.21944444444444444,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.0005855033739618805,
+   "cal_auto_rate": 0.4266666666666667,
+   "cal_risk": 0.05333333333333333,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  }
+ },
+ "partial_A1_rel": {
+  "0.05": {
+   "lambda": -0.27446106921760466,
+   "cal_auto_rate": 0.17333333333333334,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.005796815463774627,
+   "cal_auto_rate": 0.4411111111111111,
+   "cal_risk": 0.05333333333333332,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  }
+ },
+ "recal_est_A1": {
+  "0.05": {
+   "lambda": -0.17374899519404766,
+   "cal_auto_rate": 0.22555555555555556,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": 1.047178028783238e-05,
+   "cal_auto_rate": 0.4288888888888889,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  }
+ },
+ "recal_est_A1_rel": {
+  "0.05": {
+   "lambda": -0.19077910869209197,
+   "cal_auto_rate": 0.20555555555555555,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.0012365086814700662,
+   "cal_auto_rate": 0.4477777777777778,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  }
+ },
+ "oracle_A1": {
+  "0.05": {
+   "lambda": -0.19339774776922217,
+   "cal_auto_rate": 0.21888888888888888,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.00037316489390142916,
+   "cal_auto_rate": 0.43277777777777776,
+   "cal_risk": 0.05333333333333333,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  }
+ },
+ "oracle_A1_rel": {
+  "0.05": {
+   "lambda": -0.25253738850938073,
+   "cal_auto_rate": 0.18,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.026296585173122233,
+   "cal_auto_rate": 0.42277777777777775,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 974,
+   "resample_share_ok": 1.0
+  }
+ },
+ "comm_A2": {
+  "0.05": {
+   "lambda": -0.5406933980268005,
+   "cal_auto_rate": 0.03722222222222222,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.3565459366965882,
+   "cal_auto_rate": 0.10388888888888889,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  }
+ },
+ "comm_A2_rel": {
+  "0.05": {
+   "lambda": -0.5406933980268005,
+   "cal_auto_rate": 0.03722222222222222,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.3595376964148639,
+   "cal_auto_rate": 0.105,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  }
+ },
+ "partial_A2": {
+  "0.05": {
+   "lambda": -0.5073332535488135,
+   "cal_auto_rate": 0.03388888888888889,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.3133739816717529,
+   "cal_auto_rate": 0.11666666666666667,
+   "cal_risk": 0.05333333333333333,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  }
+ },
+ "partial_A2_rel": {
+  "0.05": {
+   "lambda": -0.512116548259856,
+   "cal_auto_rate": 0.03388888888888889,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.31467021970254544,
+   "cal_auto_rate": 0.11666666666666667,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  }
+ },
+ "recal_est_A2": {
+  "0.05": {
+   "lambda": -0.17657960655394397,
+   "cal_auto_rate": 0.04555555555555556,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": 0.0013994705191650303,
+   "cal_auto_rate": 0.10111111111111111,
+   "cal_risk": 0.03777777777777778,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  }
+ },
+ "recal_est_A2_rel": {
+  "0.05": {
+   "lambda": -0.23596827824502195,
+   "cal_auto_rate": 0.035,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.0039192388280789225,
+   "cal_auto_rate": 0.19555555555555557,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  }
+ },
+ "oracle_A2": {
+  "0.05": {
+   "lambda": -0.18805255524369796,
+   "cal_auto_rate": 0.051666666666666666,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": 0.001182668960602028,
+   "cal_auto_rate": 0.10722222222222222,
+   "cal_risk": 0.03333333333333333,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  }
+ },
+ "oracle_A2_rel": {
+  "0.05": {
+   "lambda": -0.299092329900064,
+   "cal_auto_rate": 0.034444444444444444,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -1.4969883059231158e-05,
+   "cal_auto_rate": 0.21166666666666667,
+   "cal_risk": 0.05277777777777777,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1354,
+   "resample_share_ok": 1.0
+  }
+ },
+ "comm_A3": {
+  "0.05": {
+   "lambda": -0.560351237467793,
+   "cal_auto_rate": 0.03333333333333333,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.40286267694775113,
+   "cal_auto_rate": 0.09166666666666666,
+   "cal_risk": 0.05333333333333332,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  }
+ },
+ "comm_A3_rel": {
+  "0.05": {
+   "lambda": -0.560351237467793,
+   "cal_auto_rate": 0.03333333333333333,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.40775800465093603,
+   "cal_auto_rate": 0.09111111111111111,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  }
+ },
+ "partial_A3": {
+  "0.05": {
+   "lambda": -0.5406934167660312,
+   "cal_auto_rate": 0.02722222222222222,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.35660719527704127,
+   "cal_auto_rate": 0.08611111111111111,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  }
+ },
+ "partial_A3_rel": {
+  "0.05": {
+   "lambda": -0.5406934167660312,
+   "cal_auto_rate": 0.02722222222222222,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": -0.36297483367402256,
+   "cal_auto_rate": 0.08722222222222223,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  }
+ },
+ "recal_est_A3": {
+  "0.05": {
+   "lambda": 0.1646485541486135,
+   "cal_auto_rate": 0.028888888888888888,
+   "cal_risk": 0.016666666666666663,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": 0.27578509593510403,
+   "cal_auto_rate": 0.16111111111111112,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  }
+ },
+ "recal_est_A3_rel": {
+  "0.05": {
+   "lambda": -0.05034234004804417,
+   "cal_auto_rate": 0.06166666666666667,
+   "cal_risk": 0.016666666666666663,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": 0.03208286246123601,
+   "cal_auto_rate": 0.23166666666666666,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  }
+ },
+ "oracle_A3": {
+  "0.05": {
+   "lambda": 0.21418061067386726,
+   "cal_auto_rate": 0.06166666666666667,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": 0.27575040157423786,
+   "cal_auto_rate": 0.16055555555555556,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  }
+ },
+ "oracle_A3_rel": {
+  "0.05": {
+   "lambda": -0.0826928434406883,
+   "cal_auto_rate": 0.056666666666666664,
+   "cal_risk": 0.016666666666666666,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  },
+  "0.10": {
+   "lambda": 0.026985961803493264,
+   "cal_auto_rate": 0.23444444444444446,
+   "cal_risk": 0.05333333333333334,
+   "n_states": 150,
+   "n": 1800,
+   "n_high": 1458,
+   "resample_share_ok": 1.0
+  }
+ }
+}

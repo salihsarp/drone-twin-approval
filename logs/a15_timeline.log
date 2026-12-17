@@ -1,0 +1,8 @@
+appended A15 at 2026-12-16 05:08:46
+2026-12-16 05:09:34 a15.py v2: drift scoring uses the delayed decision time (patch of bank.scenario_of); test bank drifttest
+2026-12-16 05:10:32 a15.py v3: import fix (RULES from labels), RuntimeWarnings silenced
+appended A15 addendum (D=140) at 2026-12-16 05:13:17
+2026-12-16 05:19:18 start run_a15.sh 22 (drift 60/100/140, then report)
+2026-12-16 05:29:21 stopped drift run (22 workers, load 58 with another study's llama-server); restart with 12 workers
+2026-12-16 05:29:56 addendum 2 (order 100,140,60; 12 workers) appended; drift060 partial dir removed (no state completed)
+2026-12-16 13:16:20 a15.py v4: item 7 also reports the contingency approver with the cal0 absolute threshold (the item-1 variant used in the paper); reporting only

@@ -1,0 +1,7 @@
+numpy
+scipy
+requests
+shapely>=2
+rasterio
+pyulog
+mavsdk<4

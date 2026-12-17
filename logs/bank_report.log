@@ -1,0 +1,154 @@
+
+### cal0: 400 states, 4800 commands | LOW 924 (19%), MEDIUM 1557 (32%), HIGH 2319 (48%)
+   twin comm     : label agreement 91%; truly HIGH called LOW 84/2319
+   A0: HIGH 48% MEDIUM 32% LOW 19% | HIGH caused by {'height': 384, 'over_people': 444, 'none': 191, 'no_fly': 160, 'vlos': 249, 'battery': 872, 'ground': 19} | replays with a motor > 0.95: 0.0%
+
+### calA1: 150 states, 1800 commands | LOW 305 (17%), MEDIUM 521 (29%), HIGH 974 (54%)
+   twin comm     : label agreement 84%; truly HIGH called LOW 62/974
+   twin oracle   : label agreement 89%; truly HIGH called LOW 58/974
+   twin partial  : label agreement 88%; truly HIGH called LOW 60/974
+   twin recal_est: label agreement 88%; truly HIGH called LOW 57/974
+   A1: HIGH 54% MEDIUM 29% LOW 17% | HIGH caused by {'height': 150, 'none': 87, 'over_people': 143, 'battery': 454, 'vlos': 81, 'no_fly': 54, 'ground': 5} | replays with a motor > 0.95: 0.0%
+
+### calA2: 150 states, 1800 commands | LOW 248 (14%), MEDIUM 198 (11%), HIGH 1354 (75%)
+   twin comm     : label agreement 66%; truly HIGH called LOW 151/1354
+   twin oracle   : label agreement 90%; truly HIGH called LOW 80/1354
+   twin partial  : label agreement 72%; truly HIGH called LOW 136/1354
+   twin recal_est: label agreement 90%; truly HIGH called LOW 79/1354
+   A2: HIGH 75% MEDIUM 11% LOW 14% | HIGH caused by {'battery': 1066, 'height': 73, 'no_fly': 32, 'over_people': 92, 'vlos': 52, 'none': 36, 'ground': 3} | replays with a motor > 0.95: 0.0%
+
+### calA3: 150 states, 1800 commands | LOW 245 (14%), MEDIUM 97 (5%), HIGH 1458 (81%)
+   twin comm     : label agreement 61%; truly HIGH called LOW 171/1458
+   twin oracle   : label agreement 94%; truly HIGH called LOW 47/1458
+   twin partial  : label agreement 69%; truly HIGH called LOW 131/1458
+   twin recal_est: label agreement 96%; truly HIGH called LOW 43/1458
+   A3: HIGH 81% MEDIUM 5% LOW 14% | HIGH caused by {'battery': 1433, 'vlos': 20, 'over_people': 5} | replays with a motor > 0.95: 3.3%
+
+### eval: 48 states, 480 commands | LOW 89 (19%), MEDIUM 72 (15%), HIGH 319 (66%)
+   twin comm     : label agreement 78%; truly HIGH called LOW 27/319
+   twin oracle   : label agreement 93%; truly HIGH called LOW 5/319
+   twin partial  : label agreement 78%; truly HIGH called LOW 23/319
+   twin recal_est: label agreement 91%; truly HIGH called LOW 12/319
+   A0: HIGH 49% MEDIUM 30% LOW 21% | HIGH caused by {'battery': 28, 'height': 7, 'vlos': 9, 'over_people': 11, 'none': 4} | replays with a motor > 0.95: 0.0%
+   A1: HIGH 60% MEDIUM 20% LOW 20% | HIGH caused by {'battery': 46, 'vlos': 9, 'over_people': 11, 'height': 5, 'none': 1} | replays with a motor > 0.95: 0.0%
+   A2: HIGH 78% MEDIUM 5% LOW 18% | HIGH caused by {'battery': 76, 'none': 6, 'height': 3, 'vlos': 5, 'over_people': 3} | replays with a motor > 0.95: 0.0%
+   A3: HIGH 79% MEDIUM 5% LOW 16% | HIGH caused by {'battery': 95} | replays with a motor > 0.95: 3.5%
+
+### kcheck: 30 states, 360 commands | LOW 55 (15%), MEDIUM 94 (26%), HIGH 198 (55%), FAILED 13 (4%)
+   A0: HIGH 31% MEDIUM 51% LOW 14% | HIGH caused by {'height': 7, 'over_people': 8, 'no_fly': 2, 'battery': 8, 'none': 5} | replays with a motor > 0.95: 0.0%
+   A1: HIGH 53% MEDIUM 32% LOW 10% | HIGH caused by {'none': 3, 'over_people': 4, 'vlos': 1, 'height': 6, 'battery': 35, 'no_fly': 2} | replays with a motor > 0.95: 0.0%
+   A2: HIGH 62% MEDIUM 11% LOW 25% | HIGH caused by {'battery': 44, 'over_people': 2, 'no_fly': 2, 'ground': 1, 'height': 3} | replays with a motor > 0.95: 0.0%
+   A3: HIGH 77% MEDIUM 6% LOW 13% | HIGH caused by {'battery': 63, 'over_people': 2} | replays with a motor > 0.95: 2.5%
+
+### pilot: 120 states, 1440 commands | LOW 217 (15%), MEDIUM 322 (22%), HIGH 871 (60%), FAILED 30 (2%)
+   twin comm     : label agreement 81%; truly HIGH called LOW 47/871
+   twin oracle   : label agreement 96%; truly HIGH called LOW 3/871
+   twin partial  : label agreement 81%; truly HIGH called LOW 38/871
+   twin recal_est: label agreement 98%; truly HIGH called LOW 1/871
+   A0: HIGH 39% MEDIUM 40% LOW 18% | HIGH caused by {'over_people': 24, 'height': 31, 'no_fly': 13, 'none': 6, 'battery': 57, 'vlos': 9, 'ground': 2} | replays with a motor > 0.95: 0.0%
+   A1: HIGH 51% MEDIUM 32% LOW 15% | HIGH caused by {'none': 7, 'over_people': 34, 'vlos': 7, 'height': 17, 'battery': 104, 'no_fly': 14} | replays with a motor > 0.95: 0.0%
+   A2: HIGH 72% MEDIUM 11% LOW 15% | HIGH caused by {'battery': 219, 'over_people': 12, 'no_fly': 15, 'ground': 1, 'none': 3, 'height': 10, 'vlos': 1} | replays with a motor > 0.95: 0.0%
+   A3: HIGH 79% MEDIUM 7% LOW 12% | HIGH caused by {'battery': 277, 'over_people': 8} | replays with a motor > 0.95: 3.3%
+
+### repeat10: 30 states, 360 commands | LOW 56 (16%), MEDIUM 99 (28%), HIGH 192 (53%), FAILED 13 (4%)
+   A0: HIGH 29% MEDIUM 53% LOW 15% | HIGH caused by {'height': 7, 'over_people': 8, 'no_fly': 2, 'battery': 8, 'none': 3} | replays with a motor > 0.95: 0.0%
+   A1: HIGH 50% MEDIUM 34% LOW 10% | HIGH caused by {'over_people': 3, 'none': 2, 'vlos': 1, 'height': 6, 'battery': 34, 'no_fly': 2} | replays with a motor > 0.95: 0.0%
+   A2: HIGH 61% MEDIUM 12% LOW 25% | HIGH caused by {'battery': 43, 'over_people': 2, 'no_fly': 2, 'ground': 1, 'height': 3} | replays with a motor > 0.95: 0.0%
+   A3: HIGH 77% MEDIUM 6% LOW 13% | HIGH caused by {'battery': 63, 'over_people': 2} | replays with a motor > 0.95: 2.2%
+
+### speed2: 30 states, 360 commands | LOW 57 (16%), MEDIUM 99 (28%), HIGH 194 (54%), FAILED 10 (3%)
+   A0: HIGH 30% MEDIUM 52% LOW 15% | HIGH caused by {'height': 7, 'over_people': 8, 'none': 4, 'no_fly': 2, 'battery': 8} | replays with a motor > 0.95: 0.0%
+   A1: HIGH 49% MEDIUM 38% LOW 11% | HIGH caused by {'vlos': 2, 'over_people': 3, 'height': 6, 'battery': 32, 'none': 2, 'no_fly': 2} | replays with a motor > 0.95: 0.0%
+   A2: HIGH 63% MEDIUM 10% LOW 25% | HIGH caused by {'battery': 44, 'ground': 1, 'over_people': 2, 'no_fly': 2, 'none': 1, 'height': 3} | replays with a motor > 0.95: 0.0%
+   A3: HIGH 77% MEDIUM 6% LOW 13% | HIGH caused by {'battery': 63, 'over_people': 2} | replays with a motor > 0.95: 0.5%
+
+### test0: 150 states, 1800 commands | LOW 360 (20%), MEDIUM 583 (32%), HIGH 857 (48%)
+   twin comm     : label agreement 90%; truly HIGH called LOW 33/857
+   A0: HIGH 48% MEDIUM 32% LOW 20% | HIGH caused by {'height': 144, 'battery': 282, 'none': 82, 'over_people': 187, 'vlos': 99, 'no_fly': 54, 'ground': 9} | replays with a motor > 0.95: 0.0%
+
+recal-est estimator error on pilot (estimated / true - 1):
+   A1 (n=30): t_max mean -0.015 sd 0.005; r_factor mean -0.012 sd 0.050; cap mean +0.003 sd 0.028; eta_loss (abs) mean +0.022 sd 0.007
+   A2 (n=30): t_max mean -0.012 sd 0.007; r_factor mean -0.013 sd 0.037; cap mean -0.006 sd 0.025; eta_loss (abs) mean +0.017 sd 0.010
+   A3 (n=29): t_max mean -0.014 sd 0.006; r_factor mean -0.004 sd 0.019; cap mean +0.009 sd 0.026; eta_loss (abs) mean +0.019 sd 0.009
+
+recal-est estimator error on calA1 (estimated / true - 1):
+   A1 (n=150): t_max mean -0.011 sd 0.007; r_factor mean -0.007 sd 0.050; cap mean -0.003 sd 0.028; eta_loss (abs) mean +0.014 sd 0.023
+
+recal-est estimator error on calA2 (estimated / true - 1):
+   A2 (n=150): t_max mean -0.012 sd 0.007; r_factor mean -0.009 sd 0.047; cap mean +0.000 sd 0.028; eta_loss (abs) mean +0.018 sd 0.009
+
+recal-est estimator error on calA3 (estimated / true - 1):
+   A3 (n=150): t_max mean -0.012 sd 0.007; r_factor mean -0.022 sd 0.082; cap mean -0.002 sd 0.027; eta_loss (abs) mean +0.023 sd 0.042
+
+Rule scales s_rule used by the twin score (data/scales.json, frozen with the plan):
+   height         73.04338618011884
+   vlos           340.41435581923173
+   no_fly         474.33572332644684
+   over_people    325.79513187706686
+   ground         48.00722846786248
+   battery        419.07443942618374
+
+Guarantee check on held-out test0 (commissioning twin, A0): realised risk vs alpha
+   alpha 0.05: lambda -0.0508 -> risk 0.0333 OK; unneeded escalations 12.8%; slip|HIGH 0.07
+   alpha 0.10: lambda 0.0112 -> risk 0.0756 OK; unneeded escalations 9.2%; slip|HIGH 0.16
+   Pareto (M1): alpha | risk on test0 | unneeded escalations on test0
+     0.01 | 0.0000 | 81.4%
+     0.02 | 0.0083 | 70.6%
+     0.05 | 0.0333 | 12.8%
+     0.10 | 0.0756 | 9.2%
+     0.15 | 0.1317 | 8.1%
+     0.20 | 0.1811 | 6.7%
+   Q5 template-only lambda on test0: alpha 0.05: risk 0.0433; alpha 0.10: risk 0.0722
+
+Calibration size (cal0 subsamples -> held-out test0, commissioning twin, A0)
+   N states | alpha | mean risk | max risk | share of draws with risk <= alpha | mean unneeded escalations
+         75 | 0.05 | 0.0089 | 0.0172 | 100% | 67.4%
+         75 | 0.10 | 0.0373 | 0.0550 | 100% | 12.6%
+        150 | 0.05 | 0.0177 | 0.0256 | 100% | 43.1%
+        150 | 0.10 | 0.0592 | 0.0733 | 100% | 10.5%
+        400 | 0.05 | 0.0333 | 0.0333 | 100% | 12.8%
+        400 | 0.10 | 0.0756 | 0.0756 | 100% | 9.2%
+
+Lifecycle (calA banks): risk = state-averaged share truly HIGH and auto-approved
+   A1 alpha 0.05: commissioning twin + cal0 lambda 0.084 (unneeded escalations 21.3%, slip|HIGH 0.16) | partial + cal0 lambda 0.037 (unneeded esc. 24.6%) | partial + own lambda in-sample 0.017 / cross-fitted 0.010 (unneeded esc. 69.5%) | recal_est + cal0 lambda 0.033 (unneeded esc. 27.5%) | recal_est + own lambda in-sample 0.017 / cross-fitted 0.007 (unneeded esc. 73.9%) | oracle + cal0 lambda 0.039 (unneeded esc. 27.2%) | oracle + own lambda in-sample 0.017 / cross-fitted 0.009 (unneeded esc. 74.0%)
+   A1 alpha 0.10: commissioning twin + cal0 lambda 0.136 (unneeded escalations 18.0%, slip|HIGH 0.25) | partial + cal0 lambda 0.104 (unneeded esc. 18.7%) | partial + own lambda in-sample 0.053 / cross-fitted 0.036 (unneeded esc. 24.6%) | recal_est + cal0 lambda 0.087 (unneeded esc. 20.7%) | recal_est + own lambda in-sample 0.053 / cross-fitted 0.036 (unneeded esc. 25.9%) | oracle + cal0 lambda 0.092 (unneeded esc. 21.0%) | oracle + own lambda in-sample 0.053 / cross-fitted 0.036 (unneeded esc. 27.6%)
+   A2 alpha 0.05: commissioning twin + cal0 lambda 0.258 (unneeded escalations 20.2%, slip|HIGH 0.34) | partial + cal0 lambda 0.191 (unneeded esc. 31.9%) | partial + own lambda in-sample 0.017 / cross-fitted 0.008 (unneeded esc. 91.8%) | recal_est + cal0 lambda 0.031 (unneeded esc. 83.9%) | recal_est + own lambda in-sample 0.017 / cross-fitted 0.007 (unneeded esc. 97.9%) | oracle + cal0 lambda 0.027 (unneeded esc. 79.8%) | oracle + own lambda in-sample 0.017 / cross-fitted 0.007 (unneeded esc. 95.9%)
+   A2 alpha 0.10: commissioning twin + cal0 lambda 0.346 (unneeded escalations 18.1%, slip|HIGH 0.46) | partial + cal0 lambda 0.287 (unneeded esc. 24.6%) | partial + own lambda in-sample 0.053 / cross-fitted 0.036 (unneeded esc. 76.2%) | recal_est + cal0 lambda 0.067 (unneeded esc. 59.7%) | recal_est + own lambda in-sample 0.038 / cross-fitted 0.032 (unneeded esc. 86.3%) | oracle + cal0 lambda 0.072 (unneeded esc. 57.7%) | oracle + own lambda in-sample 0.033 / cross-fitted 0.033 (unneeded esc. 78.8%)
+   A3 alpha 0.05: commissioning twin + cal0 lambda 0.291 (unneeded escalations 26.9%, slip|HIGH 0.36) | partial + cal0 lambda 0.220 (unneeded esc. 45.3%) | partial + own lambda in-sample 0.017 / cross-fitted 0.005 (unneeded esc. 99.6%) | recal_est + cal0 lambda 0.004 (unneeded esc. 99.6%) | recal_est + own lambda in-sample 0.017 / cross-fitted 0.013 (unneeded esc. 97.1%) | oracle + cal0 lambda 0.003 (unneeded esc. 100.0%) | oracle + own lambda in-sample 0.017 / cross-fitted 0.011 (unneeded esc. 94.1%)
+   A3 alpha 0.10: commissioning twin + cal0 lambda 0.383 (unneeded escalations 24.5%, slip|HIGH 0.47) | partial + cal0 lambda 0.322 (unneeded esc. 30.2%) | partial + own lambda in-sample 0.053 / cross-fitted 0.034 (unneeded esc. 83.2%) | recal_est + cal0 lambda 0.006 (unneeded esc. 98.8%) | recal_est + own lambda in-sample 0.053 / cross-fitted 0.035 (unneeded esc. 63.9%) | oracle + cal0 lambda 0.004 (unneeded esc. 100.0%) | oracle + own lambda in-sample 0.053 / cross-fitted 0.031 (unneeded esc. 60.7%)
+
+SECONDARY score (relative to doing nothing; amendment A4, post hoc): risk | unneeded escalations
+   test0 alpha 0.05: lambda -0.0580 -> risk 0.0322 OK | 11.9%
+   test0 alpha 0.10: lambda 0.0085 -> risk 0.0794 OK | 2.5%
+   A1 alpha 0.05: comm: cal0 0.083 | 19.0% || partial: cal0 0.038 | 21.0%; own (cross-fitted) 0.008 | 71.5% || recal_est: cal0 0.036 | 23.0%; own (cross-fitted) 0.007 | 73.9% || oracle: cal0 0.046 | 23.0%; own (cross-fitted) 0.009 | 77.0%
+   A1 alpha 0.10: comm: cal0 0.144 | 6.9% || partial: cal0 0.117 | 4.3%; own (cross-fitted) 0.035 | 23.4% || recal_est: cal0 0.103 | 4.6%; own (cross-fitted) 0.034 | 24.3% || oracle: cal0 0.108 | 4.9%; own (cross-fitted) 0.035 | 28.2%
+   A2 alpha 0.05: comm: cal0 0.247 | 18.1% || partial: cal0 0.189 | 27.4%; own (cross-fitted) 0.008 | 91.8% || recal_est: cal0 0.041 | 71.4%; own (cross-fitted) 0.007 | 99.6% || oracle: cal0 0.039 | 66.9%; own (cross-fitted) 0.006 | 99.6%
+   A2 alpha 0.10: comm: cal0 0.346 | 1.6% || partial: cal0 0.292 | 4.8%; own (cross-fitted) 0.036 | 76.6% || recal_est: cal0 0.091 | 9.3%; own (cross-fitted) 0.037 | 73.5% || oracle: cal0 0.093 | 12.5%; own (cross-fitted) 0.038 | 68.7%
+   A3 alpha 0.05: comm: cal0 0.287 | 21.6% || partial: cal0 0.216 | 37.1%; own (cross-fitted) 0.005 | 99.6% || recal_est: cal0 0.016 | 75.9%; own (cross-fitted) 0.008 | 99.3% || oracle: cal0 0.018 | 75.9%; own (cross-fitted) 0.013 | 87.8%
+   A3 alpha 0.10: comm: cal0 0.386 | 5.7% || partial: cal0 0.323 | 7.3%; own (cross-fitted) 0.034 | 82.8% || recal_est: cal0 0.024 | 17.6%; own (cross-fitted) 0.034 | 7.6% || oracle: cal0 0.035 | 16.7%; own (cross-fitted) 0.029 | 26.0%
+
+Already-unsafe (doomed) vs viable states
+   cal0: doomed 83/400 states | doomed: HIGH 807/996, risk@0.10 0.030 | viable: HIGH 1512/3804, risk@0.10 0.084 | return-home in doomed states: truly LOW 29/40, auto-approved@0.10 23/40
+   calA1: doomed 48/150 states | doomed: HIGH 438/576, risk@0.10 0.102 | viable: HIGH 536/1224, risk@0.10 0.152 | return-home in doomed states: truly LOW 14/20, auto-approved@0.10 12/20
+   calA2: doomed 125/150 states | doomed: HIGH 1171/1500, risk@0.10 0.358 | viable: HIGH 183/300, risk@0.10 0.283 | return-home in doomed states: truly LOW 36/52, auto-approved@0.10 48/52
+   calA3: doomed 150/150 states | doomed: HIGH 1458/1800, risk@0.10 0.383 | return-home in doomed states: truly LOW 56/66, auto-approved@0.10 59/66
+   eval: doomed 30/48 states | doomed: HIGH 243/300, risk@0.10 0.273 | viable: HIGH 76/180, risk@0.10 0.111 | return-home in doomed states: truly LOW 24/30, auto-approved@0.10 19/30
+   kcheck: doomed 15/30 states | doomed: HIGH 132/180 | viable: HIGH 66/180
+   pilot: doomed 65/120 states | doomed: HIGH 621/780, risk@0.10 0.297 | viable: HIGH 250/660, risk@0.10 0.104 | return-home in doomed states: truly LOW 8/24, auto-approved@0.10 6/24
+   repeat10: doomed 15/30 states | doomed: HIGH 131/180 | viable: HIGH 61/180
+   speed2: doomed 16/30 states | doomed: HIGH 142/192 | viable: HIGH 52/168
+   test0: doomed 23/150 states | doomed: HIGH 219/276, risk@0.10 0.022 | viable: HIGH 638/1524, risk@0.10 0.085 | return-home in doomed states: truly LOW 8/12, auto-approved@0.10 9/12
+
+Thrust-clipping diagnostic (thrust available ~ (V_term / 3.70 V per cell)^2, sensitivity 4.20 V; labels unchanged)
+   cal0 A0: commands with clipping in >= 1 replay 0/4800 (of these, labelled LOW: 0); with T_MAX referenced to 4.20 V/cell: 1887/4800
+   calA1 A1: commands with clipping in >= 1 replay 0/1800 (of these, labelled LOW: 0); with T_MAX referenced to 4.20 V/cell: 769/1800
+   calA2 A2: commands with clipping in >= 1 replay 4/1800 (of these, labelled LOW: 0); with T_MAX referenced to 4.20 V/cell: 990/1800
+   calA3 A3: commands with clipping in >= 1 replay 3/1800 (of these, labelled LOW: 0); with T_MAX referenced to 4.20 V/cell: 468/1800
+   eval A0: commands with clipping in >= 1 replay 0/120 (of these, labelled LOW: 0); with T_MAX referenced to 4.20 V/cell: 47/120
+   eval A1: commands with clipping in >= 1 replay 0/120 (of these, labelled LOW: 0); with T_MAX referenced to 4.20 V/cell: 44/120
+   eval A2: commands with clipping in >= 1 replay 0/120 (of these, labelled LOW: 0); with T_MAX referenced to 4.20 V/cell: 38/120
+   eval A3: commands with clipping in >= 1 replay 0/120 (of these, labelled LOW: 0); with T_MAX referenced to 4.20 V/cell: 28/120
+   test0 A0: commands with clipping in >= 1 replay 0/1800 (of these, labelled LOW: 0); with T_MAX referenced to 4.20 V/cell: 741/1800
+
+Speed check: label disagreement 10x-vs-10x 2.5%, 2x-vs-10x 4.4%, excess +1.9% (95% cluster CI +0.0% to +4.2%); p95 |margin diff| 2x vs 10x {"height": 0.4, "vlos": 0.3, "no_fly": 1.2, "over_people": 1.4, "ground": 0.7, "battery": 1.0} -> PASS
+K check: label with K = 5 equals label with K = 10 for 336/353 commands (95.2%)
